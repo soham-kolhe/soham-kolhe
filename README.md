@@ -25,9 +25,10 @@
 
 | | |
 |---|---|
-| 🟢 **Open to** | SDE internships, Software Engineer, Full-Stack / Cloud roles — Remote or Vadodara (Flexible) |
+| 🟢 **Open to** | SDE internships, Software Engineer, Full-Stack / Cloud / AI Engineer roles — Remote or anywhere in India |
 | 🎓 **Education** | B.Tech CSE, Parul University (2023–2027) · CGPA 8.59/10 |
 | 📍 **Based in** | Vadodara, Gujarat, India |
+| 🧩 **Problem Solving** | 180+ LeetCode problems · While in Round 2 of AccioJob India AI Open; built [Twiggy Genie](https://github.com/soham-kolhe/twiggy-genie) |
 
 I focus on full-stack web engineering — browser-based, real-time, and AI-integrated applications built with React, TypeScript, Node.js, and MongoDB — and I'm particularly interested in developer-facing web experiences on cloud data platforms like Microsoft Fabric.
 
@@ -38,12 +39,12 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 ## 01 · Projects
 
 ### AI Second Brain
-[![Repo](https://img.shields.io/badge/VIEW_REPO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://github.com/soham-kolhe/AI-SecondBrain)
+[![Repo](https://img.shields.io/badge/VIEW_REPO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://github.com/soham-kolhe/AI-SecondBrain) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://ai-second-brain-frontend-omega.vercel.app/)
 
 **Cut document search from minutes to seconds.** Built a Retrieval-Augmented Generation platform that turns any PDF into a queryable knowledge base — instead of scrolling through 40-page notes, ask a question and get a sourced answer back in context.
 
 - Semantic search over Pinecone's vector database — finds relevant passages, not just keyword matches
-- Auto-generates flashcards and MCQs straight from uploaded material for self-testing
+- Auto-generates flashcards and MCQs straight from uploaded material, with SM-2 spaced repetition
 - Tracks weak topics across sessions so revision targets what actually needs work
 - JWT-secured, multi-session chat history, containerized with Docker for consistent deploys
 
@@ -59,25 +60,24 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 - Room-based WebSocket architecture for synchronized multi-user drawing and live cursor tracking
 - Tldraw SDK integration with custom board CRUD APIs, from UI through backend to deployment
 - Decoupled client-server architecture (React, TypeScript, Express, Socket.io, MongoDB)
-- JWT auth, board ownership, and secure room access; MongoDB persistence for seamless session resume
+- JWT-protected REST and WebSocket access, board ownership, and MongoDB persistence for seamless session resume
 
-`React` `TypeScript` `Tldraw` `Node.js` `Express.js` `MongoDB` `Socket.io` `JWT`
+`React` `TypeScript` `Vite` `Tailwind CSS` `Tldraw` `Node.js` `Express.js` `MongoDB` `Socket.io` `JWT`
 
 <br/>
 
-### Parul MediConnect (Unified HIS)
-[![Repo](https://img.shields.io/badge/VIEW_REPO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://github.com/soham-kolhe/Parul_MediConnect)
+### Causa — Observability & Root Cause Analysis
+[![Repo](https://img.shields.io/badge/VIEW_REPO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://github.com/Pranjall-Gupta/Causa) [![Plugin](https://img.shields.io/badge/JAVA_PLUGIN-0B0C0E?style=for-the-badge&color=3ECF8E)](https://github.com/soham-kolhe/Causa-plugin-java) [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-0B0C0E?style=for-the-badge&color=3ECF8E)](https://causa-frontend-two.vercel.app)
 
-**One dashboard instead of six disconnected systems.** Hospitals often run OPD, IPD, pharmacy, and billing as separate tools with manual re-entry between them — built a unified platform to close those gaps, as a team of 4 in a hackathon.
+**Find where a failure started, not just where it surfaced.** A distributed observability platform built as a group project; my work focused on backend features and integration, developed with AI assistance.
 
-- 360° real-time dashboard tracking patients across OPD and IPD simultaneously
-- Automated PDF invoice and prescription generation via jsPDF/AutoTable — no manual paperwork
-- Role-based access control so pharmacy, billing, and clinical staff only see what's relevant
-- Coordinated data flow across departments instead of siloed record-keeping
+- Added API key authentication for projects
+- Added a Java instrumentation plugin, published to GitHub Packages
+- Added LLM-based fix suggestions through Microsoft Foundry
 
-`React 19` `Vite` `Node.js` `Express.js` `MongoDB` `jsPDF` `Tailwind CSS`
+`Spring Boot` `React` `D3.js` `OpenTelemetry` `Microsoft Foundry`
 
-<br>
+<br/>
 
 ---
 
@@ -103,6 +103,8 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 [![AZ-104 — Azure Administrator Associate](https://img.shields.io/badge/AZ--104-Azure%20Administrator%20Associate-3ECF8E?style=for-the-badge&labelColor=0B0C0E&color=3ECF8E)](https://learn.microsoft.com/api/credentials/share/en-us/SohamKolhe-0425/A3E174AF7BD307E2?sharingId=11AC43A908BC9A53)
 &nbsp;&nbsp;
 [![AI-200 — Azure AI Cloud Developer Associate](https://img.shields.io/badge/AI--200-Azure%20AI%20Cloud%20Developer%20Associate-3ECF8E?style=for-the-badge&labelColor=0B0C0E&color=3ECF8E)](https://learn.microsoft.com/en-us/users/sohamkolhe-0425/credentials/certification/azure-ai-cloud-developer-associate?tab=credentials-tab)
+&nbsp;&nbsp;
+![AI-103 — Azure AI Apps and Agents Developer Associate](https://img.shields.io/badge/AI--103-Azure%20AI%20Apps%20and%20Agents%20Developer%20Associate-3ECF8E?style=for-the-badge&labelColor=0B0C0E&color=3ECF8E)
 
 <br/>
 
@@ -139,17 +141,24 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="50%">
 
 [![Graph Theory — AlgoUniversity](https://img.shields.io/badge/Graph%20Theory-AlgoUniversity-1A1D21?style=flat-square&labelColor=0B0C0E&color=1A1D21)](https://algouniversity.com/)
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="50%">
 
-[![Computer Networks — NPTEL / IIT](https://img.shields.io/badge/Computer%20Networks-NPTEL%20%2F%20IIT-1A1D21?style=flat-square&labelColor=0B0C0E&color=1A1D21)](https://nptel.ac.in/noc/)
+[![Computer Networks — NPTEL Elite](https://img.shields.io/badge/Computer%20Networks-NPTEL%20Elite-1A1D21?style=flat-square&labelColor=0B0C0E&color=1A1D21)](https://nptel.ac.in/noc/)
 
 </td>
-<td align="center" width="33%">
+</tr>
+<tr>
+<td align="center" width="50%">
+
+[![Introduction to IoT — NPTEL Elite](https://img.shields.io/badge/Introduction%20to%20IoT-NPTEL%20Elite-1A1D21?style=flat-square&labelColor=0B0C0E&color=1A1D21)](https://nptel.ac.in/noc/)
+
+</td>
+<td align="center" width="50%">
 
 [![UX Design Job Sim — Lloyds Banking Group](https://img.shields.io/badge/UX%20Design%20Job%20Sim-Lloyds%20Banking%20Group-1A1D21?style=flat-square&labelColor=0B0C0E&color=1A1D21)](https://www.theforage.com/simulations/lloyds-banking-group/ux-design-introduction-xhef/completed)
 
@@ -170,9 +179,10 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 | **Languages** | Java · JavaScript · TypeScript · SQL |
 | **Frontend** | React.js · TypeScript · JavaScript (ES6+) · Tailwind CSS · HTML5 · CSS3 · Vite |
 | **Backend** | Node.js · Express.js · REST APIs · JWT Authentication · Socket.io (WebSockets) |
+| **AI** | RAG · LangChain · Azure OpenAI · Microsoft Foundry |
 | **Databases** | MongoDB · MySQL · Pinecone Vector Database |
 | **Cloud & Tools** | Microsoft Azure · Docker · Git · GitHub · Postman |
-| **Concepts** | Full-Stack & Client-Server Architecture · System Design · Data Structures & Algorithms · OOP · RAG · Real-Time/WebSocket Systems |
+| **Concepts** | Full-Stack & Client-Server Architecture · System Design · Data Structures & Algorithms · OOP · Real-Time/WebSocket Systems |
 
 <br>
 
@@ -209,7 +219,7 @@ I focus on full-stack web engineering — browser-based, real-time, and AI-integ
 
 <div align="center">
 
-Vadodara, Gujarat, India (IST, UTC+5:30) — open to remote work
+Vadodara, Gujarat, India (IST, UTC+5:30) — open to remote work and relocation within India
 
 **[sohamkolhe20@gmail.com](mailto:sohamkolhe20@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/soham-kolhe3318)** &nbsp;·&nbsp; **[Portfolio source](https://github.com/soham-kolhe/Soham.dev)**
 
